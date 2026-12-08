@@ -815,7 +815,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ev1_title: 'Haldi Ceremony',
       ev1_time: '11:00 AM IST',
       ev2_date_kicker: '23RD JANUARY, 2027',
-      ev2_title: 'Ring Ceremony',
+      ev2_title: 'Engagement',
       ev2_time: '7:00 PM IST',
       ev3_date_kicker: '24TH JANUARY, 2027',
       ev3_title: 'Reception of the Baraat',
