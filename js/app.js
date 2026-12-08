@@ -755,6 +755,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const translations = {
     en: {
       music_toggle_hint: 'Music',
+      floating_made_by: 'Made by Dharuv',
+      floating_create_site: 'Create your website',
       preloader_names: 'Nitya <span class="amp">&amp;</span> Tushar',
       opening_welcome: 'A Tale of Two Souls',
       devotional_blessing: '॥ ॐ नमः शिवाय ॥',
@@ -855,6 +857,8 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     hi: {
       music_toggle_hint: 'संगीत',
+      floating_made_by: 'Made by Dharuv',
+      floating_create_site: 'अपनी वेबसाइट बनवाएं',
       preloader_names: 'नित्या <span class="amp">&amp;</span> तुषार',
       opening_welcome: 'दो रूहों की एक कहानी',
       devotional_blessing: '॥ ॐ नमः शिवाय ॥',
