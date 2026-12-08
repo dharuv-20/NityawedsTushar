@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en" class="wedding-invite">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#3b0915" />
+  <title>Nitya Chaudhary &amp; Tushar Malhotra — A Tale of Two Souls</title>
+  <meta name="description" content="A Tale of Two Souls — With the blessings of their beloved grandparents, the Chaudhary and Malhotra families warmly invite you to celebrate the wedding of Nitya Chaudhary &amp; Tushar Malhotra on 23–24 January 2027 at Star Continental, Greater Noida, Uttar Pradesh." />
+
+  <!-- Open Graph Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nitya Chaudhary &amp; Tushar Malhotra — A Tale of Two Souls" />
+  <meta property="og:description" content="23–24 January 2027 • Star Continental, Greater Noida, Uttar Pradesh. Hosted by the Chaudhary and Malhotra families." />
+  <meta property="og:image" content="assets/images/nt-prewedding-1.jpg" />
+
+  <!-- Favicon (N & T Royal Crest) -->
+  <link rel="icon" type="image/jpeg" href="assets/images/nt-logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/nt-logo.jpg" />
+
+  <!-- Google Fonts: Royal Script, Serif & Devanagari Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Pinyon+Script&family=Rozha+One&family=Sacramento&family=Tenor+Sans&family=Tiro+Devanagari+Hindi:ital@0;1&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-locked">
+
+  <!-- Top Gold Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <!-- FIXED GLOBAL CONTROLS                                         -->
+  <!-- ══════════════════════════════════════════════════════════════ -->
+
+  <!-- 1. English / हिन्दी Language Toggle Button (Top-Right) -->
+  <div class="fixed-lang-wrapper">
+    <button id="lang-toggle-btn" class="lang-switcher-pill" aria-label="Toggle Language English or Hindi">
+      <span class="lang-opt active" data-lang="en">English</span>
+      <span class="lang-opt" data-lang="hi">हिन्दी</span>
+    </button>
+  </div>
+
+  <!-- 2. Floating Music / Equalizer Button (Bottom-Right) -->
+  <div class="fixed-music-wrapper">
+    <button id="music-toggle-btn" class="floating-music-btn" aria-label="Toggle Background Music">
+      <div class="music-pulse-ring"></div>
+      <div class="eq-bars" id="music-eq-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <svg class="music-icon sound-off" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+      </svg>
+      <span class="music-tooltip" data-i18n="music_toggle_hint">Music</span>
+    </button>
+  </div>
+
+  <!-- Background Audio Element (Starts at 0:10) -->
+  <audio id="wedding-music" loop preload="auto">
+    <source src="assets/audio/jee-ayaan-nu.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <!-- PRELOADER SCREEN                                              -->
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <div id="preloader" class="preloader-overlay">
+    <div class="preloader-content">
+      <div class="gold-monogram-emblem">
+        <img src="assets/images/nt-logo.jpg" alt="Nitya &amp; Tushar Monogram" class="preloader-brand-logo" />
+      </div>
+      <p class="preloader-couple" data-i18n="preloader_names">Nitya <span class="amp">&amp;</span> Tushar</p>
+      <div class="preloader-gold-line"></div>
+      <p class="preloader-sub" data-i18n="opening_welcome">A Tale of Two Souls</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <!-- BESPOKE 3D ROYAL VELVET ENVELOPE GATE                         -->
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <div id="envelope-gate" class="envelope-gate">
+    <div class="envelope-ambient-glow"></div>
+
+    <!-- Golden Vortex Portal Effect on Open -->
+    <div class="vortex-portal" id="vortex-portal">
+      <div class="vortex-spiral s1"></div>
+      <div class="vortex-spiral s2"></div>
+      <div class="vortex-spiral s3"></div>
+    </div>
+
+    <div class="envelope-gate-inner" id="envelope-tap-prompt">
+      <!-- Top Crest & Couple Title (Clear of Envelope Edges) -->
+      <div class="gate-header-block">
+        <div class="gate-royal-crest">
+          <img src="assets/images/nt-logo.jpg" alt="Nitya &amp; Tushar Monogram" class="gate-logo-img" />
+        </div>
+        <p class="gate-story-heading" data-i18n="website_heading">A Tale of Two Souls</p>
+        <h1 class="gate-couple-names" data-i18n="gate_names">Nitya <span class="gate-amp">&amp;</span> Tushar</h1>
+        <p class="gate-sub-date" data-i18n="gate_date_place">Greater Noida</p>
+      </div>
+
+      <!-- Luxury 3D Velvet Envelope (Precision SVG Seam & Sculpted Wax Seal) -->
+      <div class="royal-envelope-3d" id="royal-envelope-3d">
+        <div class="envelope-back"></div>
+
+        <!-- Rising Ivory Invitation Card Inside Envelope -->
+        <div class="envelope-inner-letter">
+          <div class="inner-letter-border">
+            <p class="inner-letter-names">Nitya &amp; Tushar</p>
+            <div class="inner-letter-rule"></div>
+            <p class="inner-letter-venue" data-i18n="website_heading">A Tale of Two Souls</p>
+          </div>
+        </div>
+
+        <!-- Front Pocket Shell with Precision Gold-Piped SVG Folds -->
+        <div class="envelope-front-shell">
+          <svg class="envelope-pocket-svg" viewBox="0 0 320 206" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="envLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#6e1326" />
+                <stop offset="100%" stop-color="#480917" />
+              </linearGradient>
+              <linearGradient id="envRightGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#661123" />
+                <stop offset="100%" stop-color="#430815" />
+              </linearGradient>
+              <linearGradient id="envBottomGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#7c172c" />
+                <stop offset="100%" stop-color="#4e0b19" />
+              </linearGradient>
+              <linearGradient id="envGoldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#b58635" />
+                <stop offset="50%" stop-color="#f3d88e" />
+                <stop offset="100%" stop-color="#b58635" />
+              </linearGradient>
+            </defs>
+            <!-- Left & Right Inner Folds -->
+            <polygon points="0,0 164,104 0,206" fill="url(#envLeftGrad)" />
+            <polygon points="320,0 156,104 320,206" fill="url(#envRightGrad)" />
+            <!-- Bottom Envelope Pocket -->
+            <polygon points="0,206 160,92 320,206" fill="url(#envBottomGrad)" />
+            <!-- Gold Seam Piping -->
+            <polyline points="0,206 160,92 320,206" fill="none" stroke="url(#envGoldLine)" stroke-width="1.2" opacity="0.65" />
+          </svg>
+        </div>
+
+        <!-- 3D Top Flap with Exact Gold Trim -->
+        <div class="envelope-flap-3d">
+          <svg class="envelope-flap-svg" viewBox="0 0 320 118" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="envFlapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#8d1c34" />
+                <stop offset="100%" stop-color="#5d0e1f" />
+              </linearGradient>
+            </defs>
+            <polygon points="0,0 320,0 160,116" fill="url(#envFlapGrad)" />
+            <polyline points="0,0 160,116 320,0" fill="none" stroke="#e5c171" stroke-width="1.4" opacity="0.78" />
+          </svg>
+        </div>
+
+        <!-- Sculpted Organic Royal Wax Seal -->
+        <div class="wax-seal-btn" id="wax-seal-btn" role="button" aria-label="Tap to Open Invitation" tabindex="0">
+          <div class="wax-seal-ring r1"></div>
+          <div class="wax-seal-ring r2"></div>
+          <svg class="wax-seal-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <radialGradient id="waxGoldDisc" cx="38%" cy="32%" r="65%">
+                <stop offset="0%" stop-color="#fff9e8" />
+                <stop offset="45%" stop-color="#ebd094" />
+                <stop offset="82%" stop-color="#c39642" />
+                <stop offset="100%" stop-color="#8b621c" />
+              </radialGradient>
+            </defs>
+            <!-- Organic scalloped wax silhouette -->
+            <path d="M50,4 C61,3 71,9 79,14 C87,19 94,28 95,39 C97,49 95,60 91,70 C87,80 79,89 69,93 C59,97 48,96 38,94 C28,92 17,86 11,77 C5,68 4,56 5,45 C6,34 11,22 19,15 C27,8 39,5 50,4 Z" fill="url(#waxGoldDisc)" stroke="#f8e3ab" stroke-width="1.2" />
+            <circle cx="50" cy="50" r="33" fill="none" stroke="#855814" stroke-width="1.1" opacity="0.55" />
+            <circle cx="50" cy="50" r="30.5" fill="none" stroke="#fff4d2" stroke-width="0.8" opacity="0.65" />
+          </svg>
+          <span class="wax-seal-script">N &amp; T</span>
+        </div>
+      </div>
+
+      <p class="gate-tap-prompt" data-i18n="tap_to_reveal">Tap the Wax Seal to Open</p>
+    </div>
+  </div>
+
+  <!-- Falling Flower Petals Canvas Background -->
+  <canvas id="petals-canvas" class="petals-canvas"></canvas>
+
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <!-- FLOATING IN-PAGE "SCROLL DOWN" PILL                           -->
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <div class="scroll-down-floating" id="scroll-down-btn" role="button" tabindex="0" aria-label="Scroll down to invitation">
+    <span data-i18n="scroll_down">SCROLL DOWN</span>
+    <svg class="hand-wave-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <!-- MAIN INVITATION CARD CONTENT                                  -->
+  <!-- ══════════════════════════════════════════════════════════════ -->
+  <main class="main-card-container">
+
+    <!-- 1. HERO PALACE ARCH (ANIMATED TRANSPARENT GIF) -->
+    <section class="section hero-jharokha-section">
+      <div class="hero-stage-box">
+        <img src="assets/images/herogif.gif" alt="Nitya &amp; Tushar - Royal Wedding Invitation" class="hero-bg-photo interactive-tap-photo" />
+      </div>
+
+      <!-- Royal Heading Ribbon Cleanly Separated Below Hero -->
+      <div class="hero-tale-ribbon reveal-on-scroll reveal-up">
+        <div class="hero-ribbon-divider" aria-hidden="true">
+          <i></i><span class="diamond-ornament"></span><i></i>
+        </div>
+        <div class="hero-crest-badge">
+          <img src="assets/images/nt-logo.jpg" alt="N &amp; T Crest" class="hero-mini-crest" />
+        </div>
+        <h2 class="hero-tale-title" data-i18n="website_heading">A Tale of Two Souls</h2>
+        <p class="hero-tale-sub" data-i18n="hero_tale_sub">Nitya Chaudhary &amp; Tushar Malhotra</p>
+        <button type="button" class="wedding-hashtag-pill" id="copy-hashtag-btn" title="Copy wedding hashtag">
+          <span>#intuitiontopheras</span>
+          <svg class="copy-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. SAVE THE DATE & SCRATCH CARD -->
+    <section class="section scratch-card-section reveal-on-scroll reveal-up" id="scratch-section">
+      <div class="section-kicker" data-i18n="save_the_date">SAVE THE DATE</div>
+      <h2 class="section-script-title" data-i18n="reveal_our_big_day">Reveal Our Big Day</h2>
+      <p class="section-instruction" data-i18n="scratch_instruction">Scratch the card to reveal</p>
+
+      <!-- Scratch Card Box -->
+      <div class="scratch-card-wrapper">
+        <div class="scratch-card-box" id="scratch-card">
+          <!-- Secret Date Underneath (Sunday, 24 January 2027) -->
+          <div class="scratch-secret-content">
+            <span class="secret-weekday" data-i18n="secret_weekday">SUNDAY</span>
+            <div class="secret-date-row">
+              <span class="secret-mon" data-i18n="secret_month">JAN</span>
+              <span class="secret-dash">—</span>
+              <span class="secret-day-num">24</span>
+              <span class="secret-dash">—</span>
+              <span class="secret-year">2027</span>
+            </div>
+            <div class="secret-gold-gem" data-i18n="event_venue_short">Star Continental, Greater Noida</div>
+          </div>
+
+          <!-- HTML5 Scratch Canvas Layer -->
+          <canvas id="scratch-canvas" class="scratch-canvas"></canvas>
+
+          <!-- Coach Tap/Scratch Hint -->
+          <div class="scratch-coach" id="scratch-coach">
+            <svg class="coach-finger-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0"/>
+              <path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2"/>
+              <path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8"/>
+              <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>
+            </svg>
+            <span class="coach-label" data-i18n="scratch_here">Scratch Here</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Romantic Subtitle -->
+      <p class="journey-hindi-lead" data-i18n="journey_lead">A beautiful journey begins...</p>
+
+      <!-- 4-Tile Staggered Countdown (Target: Sunday, 24 January 2027 at 10:00 PM IST) -->
+      <div class="video-countdown-grid" id="wedding-countdown">
+        <div class="cd-tile reveal-stagger" style="--stagger: 0;">
+          <div class="cd-num" id="cd-days">--</div>
+          <span class="cd-txt" data-i18n="days_txt">DAYS</span>
+        </div>
+        <div class="cd-tile reveal-stagger" style="--stagger: 1;">
+          <div class="cd-num" id="cd-hours">--</div>
+          <span class="cd-txt" data-i18n="hours_txt">HOURS</span>
+        </div>
+        <div class="cd-tile reveal-stagger" style="--stagger: 2;">
+          <div class="cd-num" id="cd-minutes">--</div>
+          <span class="cd-txt" data-i18n="minutes_txt">MINS</span>
+        </div>
+        <div class="cd-tile reveal-stagger" style="--stagger: 3;">
+          <div class="cd-num" id="cd-seconds">--</div>
+          <span class="cd-txt" data-i18n="seconds_txt">SECS</span>
+        </div>
+      </div>
+
+      <!-- Save to Calendar Action -->
+      <div class="calendar-cta-wrap">
+        <button type="button" id="add-calendar-btn" class="calendar-pill-btn">
+          <svg class="cal-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          <span data-i18n="save_to_calendar">Save Date to Calendar</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. FORMAL INVITATION CARD (OM EMBLEM + GRANDPARENTS + PARENTS) -->
+    <section class="section formal-card-section reveal-on-scroll reveal-scale">
+      <div class="formal-card-code-frame">
+        <!-- Gold Ornate Corner Accents -->
+        <div class="corner-gold top-left"></div>
+        <div class="corner-gold top-right"></div>
+        <div class="corner-gold bottom-left"></div>
+        <div class="corner-gold bottom-right"></div>
+
+        <div class="formal-card-inner-border">
+          <!-- Sacred Om Emblem -->
+          <div class="om-sacred-emblem">
+            <img src="assets/images/nt-om.png" alt="॥ ॐ नमः शिवाय ॥" class="om-sacred-img" />
+          </div>
+
+          <h3 class="formal-shri-ganesh" data-i18n="devotional_blessing">॥ ॐ नमः शिवाय ॥</h3>
+          <p class="formal-mantra-roman" data-i18n="devotional_roman">Om Namah Shivaya</p>
+
+          <!-- Heavenly Blessings of Grandparents -->
+          <div class="formal-heavenly-card">
+            <p class="formal-blessing-lead" data-i18n="heavenly_blessings_title">In Loving Memory &amp; Heavenly Blessings of</p>
+            <p class="formal-grandparents-line" data-i18n="bride_grandparents_line">
+              Late Smt. Kamlesh Kumari &amp; Late Shri Gajpal Singh
+            </p>
+            <p class="formal-grandparents-line" data-i18n="groom_grandparents_line">
+              Late Smt. Kamlesh Malhotra &amp; Late Shri Harish Chand Malhotra
+            </p>
+          </div>
+
+          <!-- Formal Bilingual Invitation Text -->
+          <div class="formal-blessings-block">
+            <p class="formal-invite-text" data-i18n="formal_invite_line">
+              With the blessings of their beloved grandparents, the <strong>Chaudhary and Malhotra families</strong> warmly invite you to celebrate the wedding of
+            </p>
+          </div>
+
+          <!-- Bride Name First -->
+          <div class="formal-couple-highlight">
+            <h2 class="formal-person-name bride-name" data-i18n="bride_name_full">Nitya Chaudhary</h2>
+            <p class="formal-parentage" data-i18n="bride_parents_line">
+              Daughter of <strong>Smt. Mamta Chaudhary &amp; Shri Alok Chaudhary</strong>
+            </p>
+            <p class="formal-hometown" data-i18n="delhi_city">Delhi</p>
+          </div>
+
+          <div class="formal-weds-script">
+            <span class="weds-flourish">—</span>
+            <span class="weds-word" data-i18n="weds_label">weds</span>
+            <span class="weds-flourish">—</span>
+          </div>
+
+          <!-- Groom Name -->
+          <div class="formal-couple-highlight">
+            <h2 class="formal-person-name groom-name" data-i18n="groom_name_full">Tushar Malhotra</h2>
+            <p class="formal-parentage" data-i18n="groom_parents_line">
+              Son of <strong>Late Smt. Monika Malhotra &amp; Shri Amit Malhotra</strong>
+            </p>
+            <p class="formal-hometown" data-i18n="delhi_city">Delhi</p>
+          </div>
+
+          <p class="formal-closing-wish" data-i18n="formal_closing_wish">
+            Please join us to bless the couple as they begin their life together.
+          </p>
+
+          <div class="gold-flourish-divider" aria-hidden="true">
+            <i></i><span class="diamond-ornament"></span><i></i>
+          </div>
+
+          <!-- Date & Venue Highlight -->
+          <div class="formal-venue-box">
+            <p class="formal-event-day" data-i18n="formal_date_lead">Sunday, 24th January, 2027</p>
+            <div class="formal-auspicious-times">
+              <p class="formal-time-line" data-i18n="formal_baraat_time">Reception of the Baraat: <strong>7:00 PM IST</strong></p>
+              <p class="formal-time-line" data-i18n="formal_dinner_time">Dinner: <strong>8:00 PM IST</strong></p>
+            </div>
+            <p class="formal-venue-name" data-i18n="venue_name">Star Continental</p>
+            <p class="formal-venue-address" data-i18n="venue_full_address">20, Institutional Greens-1, opposite CRPF Camp Gate No. 2, Suthiyana, Greater Noida, Uttar Pradesh</p>
+            <a href="https://maps.app.goo.gl/Zja62M383uw9WSfz9" target="_blank" rel="noopener noreferrer" class="venue-directions-btn">
+              <svg class="map-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="get_directions">Get Directions</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR BEAUTIFUL MOMENTS — CLEAN PREWEDDING SWIPE STACK -->
+    <section class="section moments-section reveal-on-scroll reveal-up">
+      <div class="section-kicker" data-i18n="glimpse_kicker">A GLIMPSE OF US</div>
+      <h2 class="section-script-title" data-i18n="moments_title">Our Beautiful Moments</h2>
+      <p class="swipe-guide-text" data-i18n="swipe_guide_text">Swipe left or right to browse memories</p>
+
+      <div class="moments-arch-deck-wrap">
+        <div class="moments-deck-stage">
+          <div class="moments-deck" id="photo-deck">
+            <article class="moment-arch-card" data-index="0">
+              <img src="assets/images/nt-prewedding-1.jpg" alt="Nitya &amp; Tushar - Prewedding Portrait 1" class="moment-img" draggable="false" />
+              <div class="moment-card-footer">
+                <span class="moment-caption-tag" data-i18n="pw_cap_1">Golden Hour Sparks</span>
+                <span class="moment-index-badge">01 / 05</span>
+              </div>
+            </article>
+
+            <article class="moment-arch-card" data-index="1">
+              <img src="assets/images/nt-prewedding-2.jpg" alt="Nitya &amp; Tushar - Prewedding Portrait 2" class="moment-img" draggable="false" />
+              <div class="moment-card-footer">
+                <span class="moment-caption-tag" data-i18n="pw_cap_2">Blooms &amp; Smiles</span>
+                <span class="moment-index-badge">02 / 05</span>
+              </div>
+            </article>
+
+            <article class="moment-arch-card" data-index="2">
+              <img src="assets/images/nt-prewedding-3.jpg" alt="Nitya &amp; Tushar - Prewedding Portrait 3" class="moment-img" draggable="false" />
+              <div class="moment-card-footer">
+                <span class="moment-caption-tag" data-i18n="pw_cap_3">Pure Joy Together</span>
+                <span class="moment-index-badge">03 / 05</span>
+              </div>
+            </article>
+
+            <article class="moment-arch-card" data-index="3">
+              <img src="assets/images/nt-prewedding-4.jpg" alt="Nitya &amp; Tushar - Prewedding Portrait 4" class="moment-img" draggable="false" />
+              <div class="moment-card-footer">
+                <span class="moment-caption-tag" data-i18n="pw_cap_4">Sacred Blessings</span>
+                <span class="moment-index-badge">04 / 05</span>
+              </div>
+            </article>
+
+            <article class="moment-arch-card" data-index="4">
+              <img src="assets/images/nt-prewedding-5.jpg" alt="Nitya &amp; Tushar - Prewedding Portrait 5" class="moment-img" draggable="false" />
+              <div class="moment-card-footer">
+                <span class="moment-caption-tag" data-i18n="pw_cap_5">Sunlit Serenity</span>
+                <span class="moment-index-badge">05 / 05</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Clean Navigation Row -->
+        <div class="swipe-nav-row">
+          <button type="button" class="deck-circle-btn" id="deck-prev-btn" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+
+          <div class="moment-dots" id="deck-dots">
+            <span class="mdot active" data-index="0"></span>
+            <span class="mdot" data-index="1"></span>
+            <span class="mdot" data-index="2"></span>
+            <span class="mdot" data-index="3"></span>
+            <span class="mdot" data-index="4"></span>
+          </div>
+
+          <button type="button" class="deck-circle-btn" id="deck-next-btn" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+        </div>
+
+        <p class="moment-quote-line" data-i18n="moment_quote">
+          “We’ll remember the turmeric on our hands, the rings we exchanged, and the faces around us.”
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. THE CELEBRATION UNFOLDS (GOLDEN TIMELINE & ALTERNATING CARDS) -->
+    <section class="section celebration-unfolds-section" id="events-section">
+      <div class="reveal-on-scroll reveal-up">
+        <div class="section-kicker" data-i18n="unfolds_kicker">THE CELEBRATION UNFOLDS</div>
+        <h2 class="section-script-title" data-i18n="celebrations_await">Celebrations Await</h2>
+        <div class="gold-flourish-divider" aria-hidden="true">
+          <i></i><span class="diamond-ornament"></span><i></i>
+        </div>
+      </div>
+
+      <div class="royal-timeline-wrapper">
+        <div class="timeline-gold-spine" aria-hidden="true"></div>
+
+        <!-- DAY 01 BADGE -->
+        <div class="timeline-day-banner reveal-on-scroll reveal-up">
+          <span class="day-pill-num" data-i18n="day_01_badge">DAY 01</span>
+          <span class="day-pill-date" data-i18n="day_01_date">Saturday, 23 January 2027</span>
+        </div>
+
+        <!-- Event 1: Haldi Ceremony -->
+        <article class="video-event-card timeline-left reveal-on-scroll reveal-slide-left">
+          <div class="timeline-node" aria-hidden="true"><span class="diamond-ornament small"></span></div>
+          <div class="event-date-kicker" data-i18n="ev1_date_kicker">23RD JANUARY, 2027</div>
+          <h3 class="event-cursive-name" data-i18n="ev1_title">Haldi Ceremony</h3>
+
+          <div class="event-art-box">
+            <img src="assets/images/nt-haldi.jpg" alt="Haldi Ceremony" class="event-full-photo interactive-tap-photo" />
+          </div>
+
+          <div class="event-floating-plate">
+            <div class="plate-date-row">
+              <span class="plate-weekday" data-i18n="day_saturday">SATURDAY</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-num">23</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-month" data-i18n="month_january">JANUARY</span>
+            </div>
+            <p class="plate-time" data-i18n="ev1_time">11:00 AM IST</p>
+            <p class="plate-venue" data-i18n="event_venue_short">Star Continental, Greater Noida</p>
+            <a href="https://maps.app.goo.gl/Zja62M383uw9WSfz9" target="_blank" rel="noopener noreferrer" class="plate-map-link">
+              <svg class="map-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="view_location">View on Map</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Event 2: Ring Ceremony -->
+        <article class="video-event-card timeline-right reveal-on-scroll reveal-slide-right">
+          <div class="timeline-node" aria-hidden="true"><span class="diamond-ornament small"></span></div>
+          <div class="event-date-kicker" data-i18n="ev2_date_kicker">23RD JANUARY, 2027</div>
+          <h3 class="event-cursive-name" data-i18n="ev2_title">Ring Ceremony</h3>
+
+          <div class="event-art-box">
+            <img src="assets/images/nt-ring.jpg" alt="Ring Ceremony" class="event-full-photo interactive-tap-photo" />
+          </div>
+
+          <div class="event-floating-plate">
+            <div class="plate-date-row">
+              <span class="plate-weekday" data-i18n="day_saturday">SATURDAY</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-num">23</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-month" data-i18n="month_january">JANUARY</span>
+            </div>
+            <p class="plate-time" data-i18n="ev2_time">7:00 PM IST</p>
+            <p class="plate-venue" data-i18n="event_venue_short">Star Continental, Greater Noida</p>
+            <a href="https://maps.app.goo.gl/Zja62M383uw9WSfz9" target="_blank" rel="noopener noreferrer" class="plate-map-link">
+              <svg class="map-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="view_location">View on Map</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- DAY 02 BADGE -->
+        <div class="timeline-day-banner reveal-on-scroll reveal-up">
+          <span class="day-pill-num" data-i18n="day_02_badge">DAY 02</span>
+          <span class="day-pill-date" data-i18n="day_02_date">Sunday, 24 January 2027</span>
+        </div>
+
+        <!-- Event 3: Reception of the Baraat -->
+        <article class="video-event-card timeline-left reveal-on-scroll reveal-slide-left">
+          <div class="timeline-node" aria-hidden="true"><span class="diamond-ornament small"></span></div>
+          <div class="event-date-kicker" data-i18n="ev3_date_kicker">24TH JANUARY, 2027</div>
+          <h3 class="event-cursive-name" data-i18n="ev3_title">Reception of the Baraat</h3>
+
+          <div class="event-art-box">
+            <img src="assets/images/nt-baraat.jpg" alt="Reception of the Baraat" class="event-full-photo interactive-tap-photo" />
+          </div>
+
+          <div class="event-floating-plate">
+            <div class="plate-date-row">
+              <span class="plate-weekday" data-i18n="day_sunday">SUNDAY</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-num">24</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-month" data-i18n="month_january">JANUARY</span>
+            </div>
+            <p class="plate-time" data-i18n="ev3_time">7:00 PM IST</p>
+            <p class="plate-venue" data-i18n="event_venue_short">Star Continental, Greater Noida</p>
+            <a href="https://maps.app.goo.gl/Zja62M383uw9WSfz9" target="_blank" rel="noopener noreferrer" class="plate-map-link">
+              <svg class="map-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="view_location">View on Map</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Event 4: Dinner -->
+        <article class="video-event-card timeline-right reveal-on-scroll reveal-slide-right">
+          <div class="timeline-node" aria-hidden="true"><span class="diamond-ornament small"></span></div>
+          <div class="event-date-kicker" data-i18n="ev4_date_kicker">24TH JANUARY, 2027</div>
+          <h3 class="event-cursive-name" data-i18n="ev4_title">Dinner</h3>
+
+          <div class="event-art-box">
+            <img src="assets/images/nt-dinner.jpg" alt="Wedding Dinner" class="event-full-photo interactive-tap-photo" />
+          </div>
+
+          <div class="event-floating-plate">
+            <div class="plate-date-row">
+              <span class="plate-weekday" data-i18n="day_sunday">SUNDAY</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-num">24</span>
+              <span class="plate-pipe">|</span>
+              <span class="plate-month" data-i18n="month_january">JANUARY</span>
+            </div>
+            <p class="plate-time" data-i18n="ev4_time">8:00 PM IST</p>
+            <p class="plate-venue" data-i18n="event_venue_short">Star Continental, Greater Noida</p>
+            <a href="https://maps.app.goo.gl/Zja62M383uw9WSfz9" target="_blank" rel="noopener noreferrer" class="plate-map-link">
+              <svg class="map-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="view_location">View on Map</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. JOIN THE CELEBRATION (CARTOON COUPLE SHOWCASE) -->
+    <section class="section celebrate-with-us-section reveal-on-scroll reveal-scale">
+      <div class="section-kicker" data-i18n="join_kicker">JOIN THE CELEBRATION</div>
+      <h2 class="section-script-title" data-i18n="celebrate_title">Celebrate With Us</h2>
+
+      <p class="celebrate-lead-para" data-i18n="celebrate_para">
+        A celebration full of warmth, laughter, music, and love that brings our families together. Join us at Star Continental to share in the joy and create unforgettable memories!
+      </p>
+
+      <div class="celebrate-couple-img-box">
+        <div class="celebrate-arch-halo" aria-hidden="true"></div>
+        <img src="assets/images/nt-couple-cutout.png" alt="Nitya &amp; Tushar Couple Illustration" class="celebrate-couple-img interactive-tap-photo" />
+      </div>
+
+      <!-- 3 Outline Hearts -->
+      <div class="three-hearts-row" aria-hidden="true">
+        <span class="heart-line"></span>
+        <svg class="gold-heart-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <span class="heart-line"></span>
+        <svg class="gold-heart-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <span class="heart-line"></span>
+        <svg class="gold-heart-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <span class="heart-line"></span>
+      </div>
+    </section>
+
+    <!-- 7. ROYAL VELVET FOOTER -->
+    <footer class="video-velvet-footer reveal-on-scroll reveal-up">
+      <div class="footer-crest-seal">
+        <img src="assets/images/nt-logo.jpg" alt="Nitya &amp; Tushar Emblem" class="footer-crest-img" />
+      </div>
+
+      <!-- Family Welcome Verse -->
+      <div class="velvet-blessing-box">
+        <p class="blessing-line" data-i18n="footer_welcome_line">
+          “The Chaudhary and Malhotra families look forward to welcoming you and celebrating together.”
+        </p>
+      </div>
+
+      <div class="velvet-gold-flourish" aria-hidden="true">
+        <i></i><span class="diamond-ornament light"></span><i></i>
+      </div>
+
+      <!-- Family & Hospitality Honor Rolls -->
+      <div class="family-honor-grid">
+
+        <!-- 1. Heavenly Blessings (Grandparents) -->
+        <div class="family-section-block">
+          <h4 class="family-block-kicker" data-i18n="heavenly_blessings_kicker">HEAVENLY BLESSINGS</h4>
+          <div class="family-sub-group">
+            <span class="family-sub-role" data-i18n="bride_gp_role">Bride's Grandparents</span>
+            <p class="family-block-names" data-i18n="bride_grandparents_line">
+              Late Smt. Kamlesh Kumari &amp; Late Shri Gajpal Singh
+            </p>
+          </div>
+          <div class="family-sub-group" style="margin-bottom: 0;">
+            <span class="family-sub-role" data-i18n="groom_gp_role">Groom's Grandparents</span>
+            <p class="family-block-names" data-i18n="groom_grandparents_line">
+              Late Smt. Kamlesh Malhotra &amp; Late Shri Harish Chand Malhotra
+            </p>
+          </div>
+        </div>
+
+        <!-- 2. Warm Welcome (Parents) -->
+        <div class="family-section-block highlight-host-block">
+          <h4 class="family-block-kicker" data-i18n="warm_welcome_title">WARM WELCOME</h4>
+          <div class="family-sub-group">
+            <span class="family-sub-role" data-i18n="bride_parents_role">Bride's Parents (Delhi)</span>
+            <p class="family-block-names main-hosts" data-i18n="bride_parents_names"><strong>Smt. Mamta Chaudhary &amp; Shri Alok Chaudhary</strong></p>
+          </div>
+          <div class="family-sub-group">
+            <span class="family-sub-role" data-i18n="groom_parents_role">Groom's Parents (Delhi)</span>
+            <p class="family-block-names main-hosts" data-i18n="groom_parents_names"><strong>Late Smt. Monika Malhotra &amp; Shri Amit Malhotra</strong></p>
+          </div>
+          <p class="family-all-relatives" data-i18n="hosting_families_note">The Chaudhary &amp; Malhotra Families</p>
+        </div>
+
+        <!-- 3. Guest Enquiries & Hospitality Contacts -->
+        <div class="family-section-block">
+          <h4 class="family-block-kicker" data-i18n="hospitality_title">WARM HOSPITALITY &amp; ENQUIRIES</h4>
+
+          <div class="footer-contact-cards">
+            <div class="footer-contact-row">
+              <div class="footer-contact-info">
+                <span class="footer-contact-role" data-i18n="main_host_role">Main Host</span>
+                <span class="footer-contact-name" data-i18n="main_host_name">Shri Amit Malhotra</span>
+              </div>
+              <a href="tel:+919582796816" class="footer-phone-pill">
+                <svg class="phone-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>95827 96816</span>
+              </a>
+            </div>
+
+            <div class="footer-contact-row">
+              <div class="footer-contact-info">
+                <span class="footer-contact-role" data-i18n="co_host_role">Co-Host</span>
+                <span class="footer-contact-name" data-i18n="co_host_name">Shri Alok Chaudhary</span>
+              </div>
+              <a href="tel:+918750958997" class="footer-phone-pill">
+                <svg class="phone-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>87509 58997</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Glowing Script Names -->
+      <div class="velvet-couple-signature">
+        <p class="signature-bride" data-i18n="sig_bride">Nitya</p>
+        <span class="signature-amp">&amp;</span>
+        <p class="signature-groom" data-i18n="sig_groom">Tushar</p>
+        <span class="footer-hashtag">#intuitiontopheras</span>
+      </div>
+
+      <!-- Golden Heart Flourish -->
+      <div class="velvet-heart-seam" aria-hidden="true">
+        <i></i>
+        <svg class="seam-heart-svg" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <i></i>
+      </div>
+
+      <div class="velvet-handcrafted-line">
+        <p class="handcrafted-lead" data-i18n="handcrafted_for">Handcrafted for</p>
+        <p class="handcrafted-names" data-i18n="handcrafted_couple">NITYA CHAUDHARY &amp; TUSHAR MALHOTRA</p>
+        <p class="handcrafted-city" data-i18n="handcrafted_city">Star Continental • Greater Noida, Uttar Pradesh</p>
+      </div>
+
+      <!-- ══════════════════════════════════════════════════════════════ -->
+      <!-- CREATOR CREDIT & CLEAN WHATSAPP CTA (BY DHARUV)                -->
+      <!-- ══════════════════════════════════════════════════════════════ -->
+      <div class="creator-showcase-box">
+        <div class="creator-cta-card">
+          <div class="creator-crest-ring" aria-hidden="true"><span class="diamond-ornament light"></span></div>
+          <h3 class="creator-cta-title" data-i18n="cta_title">Create Your Wedding Invitation</h3>
+          <p class="creator-crafted-by" data-i18n="crafted_by_dharuv">Designed &amp; Handcrafted with Love by <strong>Dharuv</strong></p>
+
+          <a href="https://wa.me/919996461616?text=Hi%20Dharuv!%20I%20loved%20this%20royal%20wedding%20invitation%20website%20and%20would%20like%20to%20get%20one%20created." target="_blank" rel="noopener noreferrer" class="creator-whatsapp-btn">
+            <svg class="wa-chat-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+            </svg>
+            <span data-i18n="make_your_invite_btn">WhatsApp Dharuv • 9996461616</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Subtle Copy Toast -->
+  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
+
+  <!-- External Confetti Utility and Main Script -->
+  <script src="js/confetti.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
