@@ -10,6 +10,16 @@
 [context.branch-deploy]
   environment = { NETLIFY_COLLAB_DISABLED = "true" }
 
+[[redirects]]
+  from = "/family"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/family/"
+  to = "/index.html"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]

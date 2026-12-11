@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <base href="/" />
   <meta name="theme-color" content="#3b0915" />
   <title>Nitya &amp; Tushar — Royal Wedding Invitation</title>
   <meta name="description" content="A Tale of Two Souls — With the blessings of the Chaudhary and Malhotra families, you are cordially invited to celebrate the royal wedding of Nitya &amp; Tushar. Tap to open your invitation." />
@@ -34,6 +35,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Parisienne&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Rozha+One&family=Sacramento&family=Tenor+Sans&family=Tiro+Devanagari+Hindi:ital@0;1&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- Route Tier Guard (Root / = Main Wedding Only; /family = Full Celebration) -->
+  <script>
+    (function () {
+      var p = window.location.pathname.replace(/\/+$/, '').toLowerCase();
+      document.documentElement.classList.add(p === '/family' ? 'tier-family' : 'tier-main');
+    })();
+  </script>
 
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="css/style.css" />
@@ -512,14 +521,14 @@
       <div class="royal-timeline-wrapper">
         <div class="timeline-gold-spine" aria-hidden="true"></div>
 
-        <!-- DAY 01 BADGE -->
-        <div class="timeline-day-banner reveal-on-scroll reveal-up">
+        <!-- DAY 01 BADGE (Family Route Only) -->
+        <div class="timeline-day-banner reveal-on-scroll reveal-up" data-tier="family">
           <span class="day-pill-num" data-i18n="day_01_badge">DAY 01</span>
           <span class="day-pill-date" data-i18n="day_01_date">Saturday, 23 January 2027</span>
         </div>
 
-        <!-- Event 1: Engagement (Saturday, 23 Jan • 7:00 PM IST) -->
-        <article class="video-event-card timeline-left reveal-on-scroll reveal-slide-left">
+        <!-- Event 1: Engagement (Family Route Only • Saturday, 23 Jan • 7:00 PM IST) -->
+        <article class="video-event-card timeline-left reveal-on-scroll reveal-slide-left" data-tier="family">
           <div class="timeline-node" aria-hidden="true"><span class="diamond-ornament small"></span></div>
           <div class="event-date-kicker" data-i18n="ev1_date_kicker">23RD JANUARY, 2027</div>
           <h3 class="event-cursive-name" data-i18n="ev1_title">Engagement</h3>
@@ -545,14 +554,14 @@
           </div>
         </article>
 
-        <!-- DAY 02 BADGE -->
-        <div class="timeline-day-banner reveal-on-scroll reveal-up">
+        <!-- DAY 02 BADGE (Family Route Only) -->
+        <div class="timeline-day-banner reveal-on-scroll reveal-up" data-tier="family">
           <span class="day-pill-num" data-i18n="day_02_badge">DAY 02</span>
           <span class="day-pill-date" data-i18n="day_02_date">Sunday, 24 January 2027</span>
         </div>
 
-        <!-- Event 2: Haldi Ceremony (Sunday, 24 Jan • 11:00 AM IST) -->
-        <article class="video-event-card timeline-right reveal-on-scroll reveal-slide-right">
+        <!-- Event 2: Haldi Ceremony (Family Route Only • Sunday, 24 Jan • 11:00 AM IST) -->
+        <article class="video-event-card timeline-right reveal-on-scroll reveal-slide-right" data-tier="family">
           <div class="timeline-node" aria-hidden="true"><span class="diamond-ornament small"></span></div>
           <div class="event-date-kicker" data-i18n="ev2_date_kicker">24TH JANUARY, 2027</div>
           <h3 class="event-cursive-name" data-i18n="ev2_title">Haldi Ceremony</h3>

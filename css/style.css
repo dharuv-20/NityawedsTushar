@@ -69,6 +69,10 @@ body.is-locked {
   height: 100vh !important;
 }
 
+html.tier-main [data-tier="family"] {
+  display: none !important;
+}
+
 /* Top Gold Scroll Progress Bar */
 .scroll-progress-track {
   position: fixed;
